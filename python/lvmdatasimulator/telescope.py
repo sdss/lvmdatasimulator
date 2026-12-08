@@ -98,7 +98,7 @@ class McDonald21(Telescope):
 
     name: str = 'mcdonald21'
     aperture_area: u.Quantity = field(
-        default_factory=lambda: math.pi * (105 * u.cm) ** 2
+        default_factory=lambda: math.pi * (104 * u.cm) ** 2
     )
     location: EarthLocation = field(default_factory=_mcdonald_location)
     utcoffset: u.Quantity = field(default_factory=lambda: -6 * u.hour)

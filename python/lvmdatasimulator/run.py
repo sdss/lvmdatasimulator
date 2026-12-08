@@ -283,7 +283,7 @@ def run_lvm_etc(params, check_lines=None, desired_snr=None, continuum=False, del
             saveplot (str):
                 if present, then the output plot will be saved in the file
             telescope (str):
-                telescope name. Defaults to 'lvm160'. Use 'mcdonald21' for AS5
+                telescope name. Defaults to 'lvm160'. Use 'mcdonald21' for SDSS-VI LVM2-North
     """
 
     if isinstance(params, str):
